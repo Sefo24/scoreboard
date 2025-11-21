@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #1B244A;
+}
+
+.name {
+    color: white;
+}    
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+#homeScore-el {
+    width: 150px;
+    background: black;
+    color: #F94F6D;
+    margin: 20px;
+    border-radius: 5px;
+    font-family: "CursedTimerUlil-Aznm.ttf";
+    font-size: 90px;
+    padding: 20px 0px;
+}
+
+#guestScore-el {
+    width: 150px;
+    background: black;
+    color: #F94F6D;
+    margin: 20px;
+    border-radius: 5px;
+    font-family: "CursedTimerUlil-Aznm.ttf";
+    font-size: 90px;
+    padding: 20px 0px;
+}
+
+#one {
+    color: #9AABD8;
+    border: solid 2px #9AABD8;
+    border-radius: 5px;
+    padding: 8px 8px ;
+    margin: 8px;
+    text-align: center;
+    font-family: "CursedTimerUlil-Aznm.ttf";
+    background-color: #1B244A;
+}
+
+#two {
+    color: #9AABD8;
+    border: solid 2px #9AABD8;
+    border-radius: 5px;
+    padding: 8px 8px ;
+    margin: 8px;
+    text-align: center;
+    font-family: "CursedTimerUlil-Aznm.ttf";
+    background-color: #1B244A;
+}
+
+#three {
+    color: #9AABD8;
+    border: solid 2px #9AABD8;
+    border-radius: 5px;
+    padding: 8px 8px ;
+    margin: 8px;
+    text-align: center;
+    font-family: "CursedTimerUlil-Aznm.ttf";
+    background-color: #1B244A;
+}
+
+#reset-el {
+    color: #F94F6D;
+    border: solid 2px black;
+    border-radius: 5px;
+    background-color: #9AABD8;
+    display: inline-block;
+    padding: 8px 16px;
+    width: auto;
+    height: auto;
+    margin: 110px auto ;
+}
+
+
+@font-face {
+    font-family: "CursedTimerUlil-Aznm.ttf";
+    src: url("fonts/CursedTimerUlil-Aznm.ttf") format("truetype");
+    font-weight: 400;
+    font-style: regular;
+} 
+
